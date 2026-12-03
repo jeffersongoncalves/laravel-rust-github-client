@@ -2,6 +2,10 @@
 
 # Laravel Rust GitHub Client
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-client?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-client/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-client/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-client/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-github-client?style=flat-square)](LICENSE.md)
+
 Small GitHub client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - a three-state "does this repo exist?" check;
