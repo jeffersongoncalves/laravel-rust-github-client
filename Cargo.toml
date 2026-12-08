@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-github-client"
+name = "jeffersongoncalves-laravel-rust-github-client"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Small GitHub client for Laravel for Rust: tri-state repo probe, b
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-github-client"
 keywords = ["laravel", "github", "api-client"]
+
+[lib]
+name = "laravel_rust_github_client"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
