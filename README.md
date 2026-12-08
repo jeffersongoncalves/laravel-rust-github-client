@@ -23,7 +23,7 @@ Rust port of [jeffersongoncalves/laravel-github-client](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-github-client = { git = "https://github.com/jeffersongoncalves/laravel-rust-github-client" }
+laravel-rust-github-client = "0.2"
 ```
 
 ```rust
